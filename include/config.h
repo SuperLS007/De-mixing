@@ -5,13 +5,13 @@
 
 // 全局配置参数
 struct Config {
-    // 结果文件数量
-    static const int NUMBER_OF_RESULT = 30;
+    // 结果文件数量(完全自定义)
+    static const int NUMBER_OF_RESULT = 10;
     
-    // 每个文件中的输入交易数量
+    // 每个文件中的输入交易数量（数据库里上限1.2w）
     static const int NUMBER_OF_TRANSACTION = 50;
     
-    // 是否随机选择输入交易 (1:随机选择, 0:顺序选择)
+    // 是否随机选择数据库中的输入交易 (1:随机选择, 0:顺序选择)
     static const int RANDOM_SELECTION = 1;
     
     // 混币服务参数
